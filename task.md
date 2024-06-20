@@ -1,0 +1,1 @@
+creating a file ,and list the files and directory,  and current working directory
